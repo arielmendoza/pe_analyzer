@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pe_analyzer/pe_analyzer.vcxproj" Id="9797e0a4-655f-4d5d-83da-923101ad90ad" />
+</Solution>

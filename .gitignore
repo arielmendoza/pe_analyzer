@@ -1,0 +1,48 @@
+# ============================================================
+# Visual Studio C++ - orbit_pe / pe_analyzer
+# ============================================================
+
+# Build output directories (final binaries)
+ARM64/
+x64/
+x86/
+Win32/
+
+# Per-project intermediate directories
+**/ARM64/
+**/x64/
+**/x86/
+**/Win32/
+**/Debug/
+**/Release/
+
+# Visual Studio metadata
+.vs/
+*.aps
+*.user
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+
+# Compiled object files and intermediate artifacts
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.res
+
+# Build logs and incremental build data
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+
+# Compiled binaries (distribute via GitHub Releases)
+*.exe
+*.dll
+*.lib
+*.exp
